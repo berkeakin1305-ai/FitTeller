@@ -1,0 +1,34 @@
+FITTELLER OFFLINE – SO KOMMT DIE APP AUFS IPHONE
+=================================================
+(Genau wie bei Kraftwerk, nur mit einem neuen Repository.)
+
+A) AM PC (einmalig)
+1. github.com > oben rechts "+" > "New repository"
+   Name: FitTeller   ·   "Public"   ·   "Create repository".
+2. Auf "uploading an existing file" klicken.
+3. ZIP entpacken, ALLE Dateien UND den Ordner "fonts" ins Fenster ziehen.
+   Ganz unten auf den grünen Knopf "Commit changes".
+4. Oben "Settings" > links "Pages" > Branch "main" und "/ (root)" > "Save".
+5. 1–2 Minuten warten. Adresse:
+   https://berkeakin1305-ai.github.io/FitTeller/
+
+B) AM IPHONE
+1. Adresse in SAFARI öffnen.
+2. Teilen (Quadrat mit Pfeil) > "Zum Home-Bildschirm" > "Hinzufügen".
+3. Einmal mit Internet über das neue Symbol öffnen, ein paar Sekunden warten.
+4. Test: Flugmodus an, App öffnen – sie sollte normal starten.
+
+GUT ZU WISSEN
+- Offline geht alles: Profil, Tagebuch, Kalorien/Eiweiß zählen, Rezepte,
+  "Was koche ich?", Einkaufsliste, eigene Rezepte mit Video oder Foto.
+- NUR ONLINE (in Claude): "Rezept erkennen" aus Instagram-/TikTok-Videos.
+  Offline kannst du das Video trotzdem speichern und das Rezept selbst eintragen.
+- Daten übertragen: Profil > "Daten als Datei sichern" und auf dem anderen
+  Gerät "Daten aus Datei laden". Größe/Gewicht kannst du auch aus einer
+  Kraftwerk-Datei übernehmen.
+- Mach ab und zu eine Sicherung. Wenn du die App vom Home-Bildschirm löschst,
+  sind die Daten auf dem iPhone weg.
+
+UPDATE EINSPIELEN
+GitHub > Repository FitTeller > "Add file" > "Upload files" > neue index.html
+und sw.js hineinziehen > "Commit changes". Danach App einmal mit Internet öffnen.
